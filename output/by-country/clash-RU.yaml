@@ -12,14 +12,26 @@ proxies:
   cipher: aes-256-gcm
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 103.88.243.142
-  port: 11592
+  server: 138.124.98.244
+  port: 8446
   udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
+  type: vless
+  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+  tls: true
+  servername: arma2ra.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: arma2ra-grpc
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: 136.148.83.69
   port: 443
   udp: true
@@ -27,7 +39,7 @@ proxies:
   password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
   sni: szqbx-ru-77dc.my-fade.cloud
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 147.45.175.81
   port: 443
   udp: true
@@ -40,8 +52,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 200.169.179.233
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: 201.51.12.98
   port: 443
   udp: true
   type: vless
@@ -49,11 +61,32 @@ proxies:
   tls: true
   servername: vps3.nemnogogo.com
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: 201.34.129.176
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  tls: true
+  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
   server: 201.34.129.176
   port: 443
   udp: true
@@ -66,46 +99,46 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 201.34.129.176
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
 - name: 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
   server: 45.80.69.225
   port: 443
   udp: true
@@ -118,32 +151,44 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
-  server: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  server: 164.37.224.51
   port: 443
   udp: true
   type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
-  server: 212.233.90.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: 2c6df23e
-  servername: birch-ledger.justext.space
-  client-fingerprint: safari
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -161,6 +206,10 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -178,5 +227,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
 rules:
 - MATCH,PROXIES
