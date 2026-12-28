@@ -23,6 +23,34 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 95.129.236.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  tls: true
+  servername: hub.victoriamet.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+    headers:
+      Host: hub.victoriamet.net
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
   server: 85d7c15fb5b2.xorvia.ir
   port: 443
   udp: true
@@ -41,6 +69,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -49,5 +79,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 rules:
 - MATCH,PROXIES
